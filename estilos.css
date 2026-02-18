@@ -1,0 +1,48 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav {
+    background-color: #34495e;
+}
+
+.menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.menu li {
+    flex: 1;
+}
+
+.menu a {
+    display: block;
+    padding: 12px;
+    text-align: center;
+    color: white;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    background-color: #2c3e50;
+}
+/* Imagen del sensor en la página principal */
+.imagen-sensor {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.imagen-sensor img {
+    width: 280px;
+    border-radius: 10px;
+}

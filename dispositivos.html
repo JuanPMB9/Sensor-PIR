@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Dispositivos</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<nav>
+    <ul class="menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="dispositivos.html">dispositivos</a></li>
+        <li><a href="codificacion.html">codificacion</a></li>
+        <li><a href="circuito.html">circuito</a></li>
+        <li><a href="analisis_de_datos.html">analisis_de_datos</a></li>
+    </ul>
+</nav>
+
+<main>
+    <h2>Dispositivos</h2>
+
+    <form>
+        <label for="sensibilidad">Sensibilidad del sensor:</label><br>
+        <select id="sensibilidad">
+            <option>Alta</option>
+            <option>Media</option>
+            <option>Baja</option>
+        </select>
+
+        <br><br>
+
+        <label for="retardo">Tiempo de retardo (segundos):</label><br>
+        <input type="number" id="retardo" min="1" max="60" value="5">
+
+        <br><br>
+
+        <label>
+            <input type="checkbox" id="alarma">
+            Activar alarma sonora
+        </label>
+
+        <br><br>
+
+        <button type="submit">Guardar configuración</button>
+    </form>
+
+    <p>⚠️ Estos parámetros permiten ajustar el comportamiento del sistema de detección.</p>
+
+</main>
+
+</body>
+</html>
